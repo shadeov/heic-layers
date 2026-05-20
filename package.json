@@ -1,0 +1,51 @@
+{
+  "name": "heic-layers",
+  "private": true,
+  "description": "Browser tool to preview every image layer in a HEIC/HEIF file and inspect metadata (EXIF, ICC, container)",
+  "author": {
+    "name": "Shadeov",
+    "url": "https://shadeov.me/"
+  },
+  "homepage": "https://shadeov.me/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shadeov/heic-layers.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shadeov/heic-layers/issues"
+  },
+  "keywords": [
+    "heic",
+    "heif",
+    "heif-layers",
+    "image-metadata",
+    "exif",
+    "libheif",
+    "nextjs"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "exifr": "^7.1.3",
+    "libheif-js": "^1.19.8",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
